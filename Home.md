@@ -5,7 +5,7 @@
 
 If you are new to BigFix customization, start your navigation by clicking [Getting Started](https://developer.bigfix.com/get-started/).
 
-`Navigate the entries in the main toolbar to access all the available documentation and media about:`
+Navigate the entries in the main toolbar to access all the available documentation and media about:
 =====================================================================================================
 The Relevance Language for retrieving and manipulating information defined on clients or collected and stored in the BigFix database.
 The Action Script Language for running configuration activities on clients and remediating lack of compliance.
