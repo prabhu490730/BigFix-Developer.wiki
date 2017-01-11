@@ -1,6 +1,6 @@
 # Welcome to the BigFix-Developer wiki!
 
-[BigFIx Development Center](https://developer.bigfix.com/)
+[BigFix Development Center](https://developer.bigfix.com/)
 ## This is the official IBM repository of information for developing IBM BigFix content, and it is tailored to satisfy the needs of both beginner and expert content developers.
 
 If you are new to BigFix customization, start your navigation by clicking [Getting Started](https://developer.bigfix.com/get-started/).
